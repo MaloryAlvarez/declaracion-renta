@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MaloryTax | Declaración de Renta</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+
+        <h1>Malory Alvarez</h1>
+
+        <p>Contadora Pública</p>
+
+    </div>
+
+
+</header>
+
+
+
+
+<section class="hero">
+
+    <div class="contenido">
+
+        <h2>
+            Consulta GRATIS tu fecha de vencimiento de Declaración de Renta
+        </h2>
+
+        <p>
+            Conoce tu fecha de vencimiento según la DIAN y recibe asesoría profesional.
+        </p>
+
+
+      <a href="#consulta" class="boton">
+    Consultar ahora
+</a>
+
+    </div>
+
+</section>
+
+
+<section class="calendario" id="consulta">
+
+
+    <h2>
+        Calendario Tributario 2026
+    </h2>
+
+
+    <p>
+        Consulta la fecha de vencimiento de tu Declaración de Renta ingresando tu número de identificación.
+    </p>
+
+
+
+    <div class="buscador">
+
+
+        <div class="consulta-renta">
+
+
+            <label>
+                Número de identificación:
+            </label>
+
+
+
+            <input 
+                type="number"
+                id="cedula"
+                placeholder="Asegurate de ingresar el número correcto "
+            >
+
+
+
+            <button id="btnConsultar">
+                Consultar vencimiento
+            </button>
+
+
+
+            <div id="resultadoConsulta"></div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+</section>
+
+
+<section class="declarar" id="declarar">
+
+    <div class="titulo-declarar">
+
+        <h2>
+            📊 ¿Estás obligado a declarar renta en 2026?
+        </h2>
+
+        <p>
+            Ingresa los valores aproximados del año gravable 2025
+            y recibe una orientación inicial en segundos.
+        </p>
+
+    </div>
+
+
+    <div class="test-renta">
+
+
+        <label>
+            Patrimonio bruto al 31 de diciembre:
+        </label>
+
+
+        <input 
+            type="text"
+            id="patrimonio"
+            placeholder="Ejemplo: $100.000.000"
+        >
+
+
+
+        <label>
+            Ingresos brutos del año:
+        </label>
+
+
+        <input 
+            type="text"
+            id="ingresos"
+            placeholder="Ejemplo: $40.000.000"
+        >
+
+
+
+        <label>
+            Consumos, compras y consignaciones:
+        </label>
+
+
+        <input 
+            type="text"
+            id="consumos"
+            placeholder="Ejemplo: $40.000.000"
+        >
+
+
+
+        <button id="btnDeclarar">
+        🔎 Revisar mi obligación de declarar
+        </button>
+
+
+
+        <div id="resultadoDeclarar"></div>
+
+
+
+    </div>
+
+
+</section>
+
+<section class="contacto" id="contacto">
+
+    <h2>
+        💬 ¿Necesitas ayuda con tu Declaración de Renta?
+    </h2>
+
+    <p>
+        Recibe asesoría profesional.
+    </p>
+
+    <a 
+    class="btn-whatsapp"
+    href="https://wa.me/573008123095?text=Hola%20Malory,%20quiero%20recibir%20asesoría%20sobre%20mi%20declaración%20de%20renta."
+    target="_blank">
+
+        💬 Contactar a Malory
+
+    </a>
+
+</section>
+
+<section class="aviso-legal">
+
+    <p>
+        <strong>Aviso:</strong> La información suministrada corresponde a una orientación inicial y no reemplaza el análisis tributario profesional. La determinación de la obligación de declarar y el contenido de la declaración dependen de la información completa del contribuyente y de la normativa vigente.
+    </p>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Malory Álvarez
+    </p>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+
+</html>

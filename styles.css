@@ -1,0 +1,789 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+background:#f5f7fb;
+
+color:#953183;
+
+}
+
+header{
+
+background:#953183;
+
+color:white;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 10%;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin-left:25px;
+
+font-weight:500;
+
+}
+
+.hero{
+
+height:70vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#795b73,#953183);
+
+color:white;
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.hero h2{
+
+font-size:50px; 
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+margin-bottom:30px;
+
+}
+
+.boton{
+
+background:#498f9a;
+
+padding:18px 35px;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+font-size:20px;
+
+}
+
+.servicios{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+padding:60px 10%;
+
+}
+
+.card{
+
+background:white;
+
+padding:30px;
+
+border-radius:12px;
+
+box-shadow:0 10px 30px #498f9a;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+}
+
+footer{
+
+background:#953183;
+
+color:white;
+
+padding:30px;
+
+text-align:center;
+
+}
+/* Calendario Tributario MaloryTax */
+
+.calendario {
+    padding: 50px;
+    background-color: #f8f4f8;
+    text-align: center;
+}
+
+.calendario h2 {
+    color: #953183;
+}
+
+.buscador {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 900px;
+    box-shadow: 0 5px 15px rgba(149,49,131,0.15);
+}
+
+.buscador input,
+.buscador select {
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #953183;
+    border-radius: 8px;
+}
+
+.buscador button {
+    background-color: #498f9a;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+    background-color:#498f9a;
+}
+
+.calendario table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.calendario th {
+    background-color: #953183;
+    color: white;
+    padding: 15px;
+}
+
+.calendario td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+/* ===== Resultado de la consulta ===== */
+
+.consulta-renta{
+    max-width:700px;
+    margin:0 auto;
+}
+
+.consulta-renta label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+    color:#953183;
+}
+
+.consulta-renta input{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.consulta-renta button{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    background:#498f9a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.consulta-renta button:hover{
+
+    background:#7a286b;
+
+}
+
+#resultadoConsulta{
+
+    margin-top:35px;
+
+}
+
+.resultado-card{
+
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    border-left:8px solid #953183;
+    text-align:center;
+
+}
+
+.resultado-card h3{
+
+    color:#953183;
+    font-size:28px;
+    margin-bottom:20px;
+
+}
+
+.resultado-card h2{
+
+    color:#498f9a;
+    font-size:40px;
+    margin:20px 0;
+
+}
+
+.resultado-card p{
+
+    font-size:18px;
+    color:#555;
+    margin:10px 0;
+
+}
+/* ===== Resultado profesional ===== */
+
+.check{
+
+width:80px;
+height:80px;
+background:#953183;
+color:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:40px;
+margin:0 auto 20px;
+
+}
+
+.resultado-card{
+
+background:white;
+padding:40px;
+border-radius:18px;
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+margin-top:40px;
+text-align:center;
+
+}
+
+.resultado-card h1{
+
+font-size:42px;
+color:#953183;
+margin:20px 0;
+
+}
+
+.resultado-card h2{
+
+font-size:32px;
+color:#498f9a;
+margin:15px 0;
+
+}
+
+.resultado-card p{
+
+font-size:18px;
+margin:15px 0;
+color:#555;
+
+}
+
+.btn-whatsapp{
+
+display:inline-block;
+margin-top:30px;
+background:#25D366;
+color:white;
+padding:16px 30px;
+border-radius:10px;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+transition:.3s;
+
+}
+
+.btn-whatsapp:hover{
+
+    opacity:0.9;
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.contacto{
+
+    background:#953183;
+    color:white;
+    text-align:center;
+    padding:60px 10%;
+
+}
+
+
+.contacto h2{
+
+    font-size:32px;
+    margin-bottom:20px;
+
+}
+
+
+.contacto p{
+
+    font-size:20px;
+    margin-bottom:30px;
+
+}
+header{
+
+    background:#953183;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+
+    position:sticky;
+    top:0;
+    z-index:9999;
+
+}
+body{
+    margin:0;
+}
+.disclaimer{
+
+    font-size:14px;
+    color:#666;
+    margin-top:20px;
+    font-style:italic;
+
+}
+/* ==============================
+   SECCIÓN ¿DEBO DECLARAR?
+============================== */
+
+.declarar{
+
+    background:#f8f4f8;
+    padding:70px 10%;
+    text-align:center;
+
+}
+
+
+.titulo-declarar h2{
+
+    color:#953183;
+    font-size:35px;
+    margin-bottom:15px;
+
+}
+
+
+.titulo-declarar p{
+
+    color:#555;
+    font-size:18px;
+    margin-bottom:35px;
+
+}
+
+
+.test-renta{
+
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+
+.test-renta label{
+
+    display:block;
+    text-align:left;
+    margin-top:20px;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#953183;
+
+}
+
+
+.test-renta input{
+
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:18px;
+
+}
+
+
+#btnDeclarar{
+
+    width:100%;
+    margin-top:30px;
+    padding:16px;
+    background:#498f9a;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+
+#btnDeclarar:hover{
+
+    background:#953183;
+
+}
+
+
+#resultadoDeclarar{
+
+    margin-top:30px;
+
+}
+/* ==========================
+   DISEÑO PARA CELULARES
+========================== */
+
+@media (max-width:768px){
+
+header{
+
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+nav{
+
+    margin-top:20px;
+
+}
+
+
+nav a{
+
+    display:block;
+    margin:12px 0;
+
+}
+
+
+.hero{
+
+    height:auto;
+    padding:50px 20px;
+
+}
+
+
+.hero h2{
+
+    font-size:32px;
+
+}
+
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+
+.servicios{
+
+    padding:40px 20px;
+
+}
+
+
+.calendario,
+.declarar{
+
+    padding:40px 20px;
+
+}
+
+
+.buscador,
+.test-renta{
+
+    padding:25px 20px;
+
+}
+
+
+.resultado-card{
+
+    padding:25px 15px;
+
+}
+
+
+.resultado-card h3{
+
+    font-size:22px;
+
+}
+
+
+.resultado-card h2{
+
+    font-size:30px;
+
+}
+
+
+.contacto h2{
+
+    font-size:26px;
+
+}
+
+}
+/* Ajustes para celular */
+@media (max-width: 768px){
+
+    header{
+        flex-direction:column;
+        padding:15px 5%;
+        text-align:center;
+    }
+
+
+    .logo h1{
+        font-size:28px;
+    }
+
+
+    .logo p{
+        font-size:14px;
+    }
+
+
+    nav{
+        display:flex;
+        justify-content:center;
+        gap:15px;
+        margin-top:15px;
+        flex-wrap:wrap;
+    }
+
+
+    nav a{
+        margin-left:0;
+        font-size:14px;
+        padding:8px 12px;
+        border-radius:8px;
+        background:rgba(255,255,255,0.15);
+    }
+
+
+    .hero h2{
+        font-size:32px;
+    }
+
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+@media (min-width: 769px){
+
+    .hero{
+        height:55vh;
+        padding:20px;
+    }
+
+
+    .hero h2{
+        font-size:42px;
+        margin-bottom:15px;
+    }
+
+
+    .hero p{
+        font-size:20px;
+        margin-bottom:20px;
+    }
+
+
+    .servicios{
+        padding:35px 10%;
+        gap:20px;
+    }
+
+
+    .card{
+        padding:25px;
+    }
+
+
+    .calendario,
+    .declarar,
+    .contacto{
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+
+    .test-renta{
+        padding:30px;
+    }
+
+}
+@media (max-width:768px){
+
+    .hero{
+        min-height:100vh;
+        height:auto;
+        display:flex;
+        align-items:center;
+        padding:30px 20px;
+    }
+
+
+    .servicios{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        padding:40px 20px;
+        gap:20px;
+    }
+
+
+    .card{
+        padding:25px;
+    }
+
+
+    .calendario{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        padding:40px 20px;
+    }
+
+
+    .declarar{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        padding:40px 20px;
+    }
+
+
+    .contacto{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        padding:40px 20px;
+    }
+
+
+    .hero h2{
+        font-size:32px;
+    }
+
+
+    .hero p{
+        font-size:18px;
+    }
+
+
+    .titulo-declarar h2{
+        font-size:28px;
+    }
+
+
+    .resultado-card{
+        padding:25px;
+    }
+
+}
+.aviso-legal{
+
+    background:#f8f4f8;
+    padding:25px 10%;
+    text-align:center;
+    border-top:1px solid #e5d7e2;
+
+}
+
+.aviso-legal p{
+
+    max-width:900px;
+    margin:auto;
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+
+}
+
+.aviso-legal strong{
+
+    color:#953183;
+
+}
